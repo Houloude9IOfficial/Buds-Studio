@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>BudsStudio</string>
+<key>CFBundleIdentifier</key><string>local.budsstudio.controller</string>
+<key>CFBundleName</key><string>Buds Studio</string>
+<key>CFBundleDisplayName</key><string>Buds Studio</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>2.2</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleIconFile</key><string>Studio.icns</string>
+<key>LSMinimumSystemVersion</key><string>14.2</string>
+<key>NSAudioCaptureUsageDescription</key><string>Spatialize other apps’ sound for your Buds in real time. No recordings are saved.</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Connect to your paired Galaxy Buds4 Pro to read battery levels and change noise controls and sound settings.</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>Control Galaxy Buds4 Pro over Bluetooth.</string>
+</dict></plist>
